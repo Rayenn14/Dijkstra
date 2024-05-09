@@ -1,5 +1,5 @@
 package graphe;
- 
+  
 import java.util.List;
 
 public class GrapheHHAdj extends Graphe {
